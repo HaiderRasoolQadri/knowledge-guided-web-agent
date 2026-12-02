@@ -1,0 +1,56 @@
+{
+  "travel_restaurant": [
+    "SELECT"
+  ],
+  "travel_car_rental": [
+    "TYPE"
+  ],
+  "shopping_department": [
+    "TYPE"
+  ],
+  "travel_airlines": [
+    "TYPE"
+  ],
+  "shopping_fashion": [
+    "TYPE"
+  ],
+  "entertainment_movie": [
+    "SELECT"
+  ],
+  "travel_other": [
+    "SELECT"
+  ],
+  "travel_ground": [
+    "SELECT"
+  ],
+  "shopping_general": [
+    "CLICK"
+  ],
+  "shopping_auto": [
+    "TYPE"
+  ],
+  "entertainment_music": [
+    "CLICK"
+  ],
+  "entertainment_event": [
+    "TYPE"
+  ],
+  "shopping_speciality": [
+    "SELECT"
+  ],
+  "shopping_digital": [
+    "TYPE"
+  ],
+  "entertainment_game": [
+    "TYPE"
+  ],
+  "travel_general": [
+    "TYPE"
+  ],
+  "travel_hotel": [
+    "SELECT"
+  ],
+  "entertainment_sports": [
+    "CLICK"
+  ]
+}

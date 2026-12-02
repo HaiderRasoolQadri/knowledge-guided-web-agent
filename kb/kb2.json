@@ -1,0 +1,137 @@
+{
+  "SELECT": {
+    "rules": [
+      {"priority": 1, "attribute": "tag", "value": "select", "confidence": "very_high"},
+      {"priority": 1.5, "attribute": "role", "value": "listbox", "confidence": "very_high"},
+      {"priority": 1.5, "attribute": "role", "value": "combobox", "confidence": "high"},
+      {"priority": 1.8, "attribute": "tag", "value": "a", "confidence": "medium", "note": "many selects are links"},
+      {"priority": 1.8, "attribute": "tag", "value": "div", "confidence": "medium"},
+      {"priority": 2, "attribute": "role", "value": "option", "confidence": "high"},
+      {"priority": 2.2, "attribute": "aria-selected", "exists": true, "confidence": "high"},
+      {"priority": 2.3, "attribute": "data-value", "exists": true, "confidence": "medium"},
+      {"priority": 2.4, "attribute": "role", "value": "option", "confidence": "high"},
+      {"priority": 2, "attribute": "aria-selected", "exists": true, "confidence": "high"},
+      {"priority": 2, "attribute": "role", "value": "radio", "confidence": "high"},
+      {"priority": 2, "attribute": "role", "value": "checkbox", "confidence": "high"},
+      {"priority": 2.5, "attribute": "aria-label", "contains": ["select", "choose", "pick", "option"], "confidence": "high"},
+      {"priority": 3, "attribute": "name", "matches_target": true, "confidence": "very_high"},
+      {"priority": 3, "attribute": "id", "matches_target": true, "confidence": "high"},
+      {"priority": 3.5, "attribute": "class", "contains": ["dropdown", "select", "picker", "combobox", "listbox", "MuiSelect", "ant-select"], "confidence": "medium"},
+      {"priority": 4, "attribute": "aria-checked", "exists": true, "confidence": "high"},
+      {"priority": 4.5, "attribute": "type", "value": "radio", "confidence": "high"},
+      {"priority": 4.5, "attribute": "type", "value": "checkbox", "confidence": "high"},
+      {"priority": 5, "attribute": "placeholder", "matches_target": true, "confidence": "medium"}
+    ],
+    "exclusions": []
+  },
+  "TYPE": {
+    "rules": [
+      {"priority": 1, "attribute": "tag", "value": "input", "confidence": "very_high"},
+      {"priority": 1, "attribute": "tag", "value": "textarea", "confidence": "very_high"},
+      {"priority": 1.5, "attribute": "contenteditable", "value": "true", "confidence": "high"},
+      {"priority": 2, "attribute": "type", "value": "text", "confidence": "very_high"},
+      {"priority": 2.2, "attribute": "contenteditable", "value": "true", "confidence": "high"},
+      {"priority": 2.3, "attribute": "role", "value": "textbox", "confidence": "high"},
+      {"priority": 2, "attribute": "type", "value": "email", "confidence": "very_high"},
+      {"priority": 2, "attribute": "type", "value": "search", "confidence": "very_high"},
+      {"priority": 2.5, "attribute": "tag", "value": "a", "confidence": "low", "note": "some type actions use links (dataset quirk)"},
+      {"priority": 2.5, "attribute": "tag", "value": "div", "confidence": "low"},
+      {"priority": 3, "attribute": "name", "matches_target": true, "confidence": "very_high"},
+      {"priority": 3, "attribute": "placeholder", "matches_target": true, "confidence": "very_high"},
+      {"priority": 3.5, "attribute": "aria-label", "matches_target": true, "confidence": "high"},
+      {"priority": 4, "attribute": "id", "matches_target": true, "confidence": "high"},
+      {"priority": 4.5, "attribute": "type", "value": "tel", "confidence": "high"},
+      {"priority": 4.5, "attribute": "type", "value": "number", "confidence": "high"},
+      {"priority": 5, "attribute": "name", "contains": ["search", "query", "email", "user", "location", "date", "zip", "name", "phone", "city", "from", "to", "pickup", "dropoff", "destination", "origin", "departure", "arrival", "address", "keyword", "term", "q"], "confidence": "high"}
+    ],
+    "exclusions": []
+  },
+  "CLICK": {
+    "rules": [
+      {"priority": 1, "attribute": "tag", "value": "button", "confidence": "very_high"},
+      {"priority": 1, "attribute": "tag", "value": "a", "confidence": "very_high"},
+      {"priority": 1.5, "attribute": "type", "value": "button", "confidence": "very_high"},
+      {"priority": 1.5, "attribute": "type", "value": "submit", "confidence": "very_high"},
+      {"priority": 1.9, "attribute": "tabindex", "exists": true, "confidence": "medium"},
+      {"priority": 2.1, "attribute": "role", "value": "menuitem", "confidence": "medium"},
+      {"priority": 2, "attribute": "role", "value": "button", "confidence": "high"},
+      {"priority": 2, "attribute": "role", "value": "link", "confidence": "high"},
+      {"priority": 2.5, "attribute": "tag", "value": "div", "confidence": "medium"},
+      {"priority": 2.5, "attribute": "tag", "value": "span", "confidence": "medium"},
+      {"priority": 3, "attribute": "text_content", "matches_target": true, "confidence": "high"},
+      {"priority": 3, "attribute": "aria-label", "matches_target": true, "confidence": "high"},
+      {"priority": 3.5, "attribute": "class", "contains": ["btn", "button", "clickable", "icon", "MuiButton", "ant-btn"], "confidence": "medium"},
+      {"priority": 4, "attribute": "aria-label", "contains": ["search", "menu", "open", "toggle", "book", "select", "find", "go", "next", "submit", "add", "cart", "buy", "apply", "filter", "sort", "close", "back", "previous"], "confidence": "medium"},
+      {"priority": 5, "attribute": "id", "matches_target": true, "confidence": "medium"}
+    ],
+    "exclusions": []
+  },
+  "SEARCH": {
+    "rules": [
+      {"priority": 1, "attribute": "type", "value": "search", "confidence": "very_high"},
+      {"priority": 2, "attribute": "role", "value": "searchbox", "confidence": "very_high"},
+      {"priority": 3, "attribute": "aria-label", "contains": ["search"], "confidence": "high"},
+      {"priority": 4, "attribute": "name", "contains": ["search", "query", "q", "find", "keyword", "term"], "confidence": "high"},
+      {"priority": 5, "attribute": "placeholder", "contains": ["search", "find", "look", "type", "enter"], "confidence": "high"}
+    ],
+    "exclusions": []
+  },
+  "LOGIN": {
+    "rules": [
+      {"priority": 1, "attribute": "type", "value": "email", "confidence": "very_high"},
+      {"priority": 2, "attribute": "type", "value": "password", "confidence": "very_high"},
+      {"priority": 3, "attribute": "name", "contains": ["email", "user", "login", "pass", "username"], "confidence": "high"},
+      {"priority": 4, "attribute": "placeholder", "contains": ["email", "username", "password"], "confidence": "high"},
+      {"priority": 5, "attribute": "button_text", "contains": ["log in", "login", "sign in", "signin"], "confidence": "very_high"}
+    ],
+    "exclusions": []
+  },
+  "SUBMIT": {
+    "rules": [
+      {"priority": 1, "attribute": "type", "value": "submit", "confidence": "very_high"},
+      {"priority": 2, "attribute": "button_text", "contains": ["submit", "confirm", "book", "search", "find", "go", "continue", "proceed", "place", "apply", "save", "send", "done", "next", "checkout"], "confidence": "very_high"},
+      {"priority": 3, "attribute": "aria-label", "contains": ["search", "submit", "confirm", "book", "find", "apply", "save"], "confidence": "high"},
+      {"priority": 4, "attribute": "tag", "value": "button", "confidence": "medium"},
+      {"priority": 5, "attribute": "role", "value": "button", "confidence": "medium"}
+    ],
+    "exclusions": []
+  },
+  "NAVIGATE": {
+    "rules": [
+      {"priority": 1, "attribute": "tag", "value": "a", "confidence": "very_high"},
+      {"priority": 2, "attribute": "text_content", "matches_target": true, "confidence": "very_high"},
+      {"priority": 3, "attribute": "aria-label", "matches_target": true, "confidence": "high"},
+      {"priority": 4, "attribute": "aria-label", "contains": ["explore", "view", "go", "open", "navigate", "menu", "home"], "confidence": "high"}
+    ],
+    "exclusions": []
+  },
+  "FILTER": {
+    "rules": [
+      {"priority": 1, "attribute": "type", "value": "checkbox", "confidence": "very_high"},
+      {"priority": 2, "attribute": "type", "value": "radio", "confidence": "very_high"},
+      {"priority": 3, "attribute": "tag", "value": "select", "confidence": "high"},
+      {"priority": 4, "attribute": "name", "matches_target": true, "confidence": "very_high"},
+      {"priority": 5, "attribute": "name", "contains": ["filter", "sort", "category", "price", "rating", "brand", "size", "color", "type"], "confidence": "high"}
+    ],
+    "exclusions": []
+  },
+  "FILL_FORM": {
+    "rules": [
+      {"priority": 1, "attribute": "tag", "value": "input", "confidence": "very_high"},
+      {"priority": 2, "attribute": "tag", "value": "textarea", "confidence": "very_high"},
+      {"priority": 3, "attribute": "type", "value": "text", "confidence": "high"},
+      {"priority": 4, "attribute": "name", "matches_target": true, "confidence": "very_high"},
+      {"priority": 5, "attribute": "placeholder", "matches_target": true, "confidence": "high"}
+    ],
+    "exclusions": []
+  },
+  "SCROLL": {
+    "rules": [
+      {"priority": 1, "attribute": "button_text", "contains": ["load more", "show more", "view more", "next", "see more", "more results"], "confidence": "very_high"},
+      {"priority": 2, "attribute": "role", "value": "main", "confidence": "high"},
+      {"priority": 3, "attribute": "tag", "value": "main", "confidence": "high"},
+      {"priority": 4, "attribute": "aria-label", "contains": ["next", "more", "scroll", "page"], "confidence": "medium"}
+    ],
+    "exclusions": []
+  }
+}
