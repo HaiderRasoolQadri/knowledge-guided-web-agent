@@ -1,0 +1,98 @@
+task_id,task,action_type,ground_truth_id,total_elements,top10_ids,kb2_top1,kb2_top3,kb2_top5,kb2_top10,llm_correct,gt_rank,baseline_correct,random_correct,keyword_matchable
+0,"Check for pickup restaurant available in Boston, NY on March",SELECT,136,174,"['804', '136', '779', '738', '805', '807', '809', '811', '813', '815']",0,1,1,1,0,2,1,1,1
+1,Book a winery tour in Napa Valley in a winery which serves M,SELECT,110,175,"['813', '708', '752', '717', '816', '818', '820', '822', '824', '826']",0,0,0,0,0,-1,0,0,0
+3,Find a mini van at Brooklyn City from April 5th to April 8th,TYPE,198,799,"['198', '3810', '4113', '3788', '3784', '1120', '1312', '1324', '1858', '2078']",1,1,1,1,1,1,1,0,0
+5,Compare the fare types to book a 1-adult ticket from Springf,TYPE,127,352,"['127', '1072', '1292', '1090', '1098', '1123', '1133', '1143', '1153', '1164']",1,1,1,1,0,1,1,0,0
+6,Get an SUV with an additional driver and wifi for pick up in,SELECT,133,492,"['1479', '2191', '2935', '1329', '1935', '2026', '1360', '1512', '2073', '2236']",0,0,0,0,0,-1,1,0,1
+7,Find a men's UA outlet T-shirt of XL size and add to cart.,CLICK,4946,1133,"['1625', '1764', '1980', '2070', '2272', '2282', '2303', '2309', '2321', '2600']",0,0,0,0,0,-1,1,0,1
+8,Browse for wall art with a price range of $25 to $50.,CLICK,158,438,"['3138', '2516', '531', '664', '1387', '2523', '416', '3670', '280', '632']",0,0,0,0,0,-1,1,0,0
+9,Add the cheapest Women's Sweaters to my shopping cart.,CLICK,463,443,"['407', '3128', '2506', '1241', '1317', '1377', '1472', '1853', '1971', '2073']",0,0,0,0,0,-1,1,0,0
+10,Find a cheapest SUV in Brooklyn for 1 day.,CLICK,618,1424,"['545', '845', '1346', '656', '4159', '4183', '445', '828', '450', '836']",0,0,0,0,0,-1,0,0,0
+11,From Birmingham (BHX) to Paris search for packages with casi,CLICK,513,1419,"['737', '1070', '546', '4025', '4040', '513', '636', '702', '662', '710']",0,0,0,1,0,6,1,0,1
+12,Find a comedy movie streaming on Netflix and add to watchlis,CLICK,148,1621,"['5619', '973', '991', '148', '912', '932', '953', '997', '1031', '1993']",0,0,1,1,0,4,1,0,1
+13,Book parking spot for James SMith at Stewart Hotel in New Yo,CLICK,663,284,"['1431', '1392', '605', '631', '325', '327', '329', '398', '418', '424']",0,0,0,0,0,-1,0,0,1
+14,Find motorcycle parking near Radio City Music Hall.,CLICK,660,284,"['628', '1397', '602', '322', '324', '326', '395', '415', '421', '1208']",0,0,0,0,0,-1,0,0,1
+15,Browse events happening at Madison Square Garden.,CLICK,99,284,"['256', '334', '462', '580', '261', '269', '670', '272', '843', '275']",0,0,0,0,0,-1,1,0,0
+16,Find parking in New York City from June 5th to 9th.,CLICK,734,284,"['1463', '676', '1274', '1306', '702', '396', '398', '400', '469', '489']",0,0,0,0,0,-1,0,0,1
+17,Get quote for Amtrak vacation for two adults across country ,CLICK,159,616,"['4959', '4967', '4919', '4981', '397', '479', '5752', '5505', '571', '1079']",0,0,0,0,0,-1,1,0,0
+18,See today's deals on video games and find the best deal on t,CLICK,806,942,"['889', '1164', '2117', '2681', '2698', '3256', '3506', '3526', '806', '479']",0,0,0,1,0,9,1,0,0
+19,Find Metformin 1000mg tablet price and details.,CLICK,172,1458,"['2144', '172', '1848', '2138', '1815', '1863', '1200', '1868', '1870', '1874']",0,1,1,1,0,2,1,1,0
+20,Add a pair of diamond stud earrings to the cart.,CLICK,168,404,"['2878', '2198', '3575', '3596', '439', '309', '655', '320', '2870', '328']",0,0,0,0,0,-1,1,0,0
+21,Find men's running shoes of size 9 with lowest price and add,CLICK,1649,1132,"['4493', '4499', '4702', '4708', '6661', '1649', '1793', '1889', '1949', '1985']",0,0,0,1,0,6,1,0,1
+22,Show reviews of top critics for lowest rated Tom Hanks work,CLICK,89,1810,"['592', '596', '1965', '3146', '16789', '16992', '16998', '17571', '17577', '17593']",0,0,0,0,0,-1,1,0,0
+23,"Find a ticket from Abbotsford to Sheboygan on March 26, 2023",CLICK,134,191,"['2302', '134', '403', '453', '535', '2574', '2618', '2650', '328', '651']",0,1,1,1,0,2,1,1,0
+24,"Find bus stops in Alanson, MI",CLICK,81,196,"['367', '1011', '352', '81', '1019', '304', '417', '497', '1063', '1100']",0,0,1,1,0,4,1,0,0
+25,Add to my basket tickets for 3 people from New York to Alfre,CLICK,86,168,"['2230', '322', '344', '394', '474', '2508', '2560', '2597', '268', '590']",0,0,0,0,0,-1,1,0,0
+26,Search for used Jaguar XFs with no black exterior color and ,CLICK,120,411,"['893', '309', '1277', '1328', '1345', '1362', '1514', '1850', '1415', '1431']",0,0,0,0,0,-1,1,0,0
+27,Browse Tokyo's best tea related attractions in the morning.,CLICK,303,575,"['255', '258', '697', '957', '1030', '1057', '1102', '1149', '1194', '1256']",0,0,0,0,0,-1,1,0,0
+28,Get the lowest priced plus size one piece active swimsuit in,CLICK,174,413,"['3131', '2517', '1303', '1343', '1525', '1879', '1988', '295', '647', '306']",0,0,0,0,0,-1,1,0,0
+29,Check for travel requirements when travelling from New York ,CLICK,142,334,"['142', '255', '973', '275', '339', '564', '381', '328', '659', '764']",1,1,1,1,0,1,1,0,1
+30,Filter women's sports bras that are purple  with high suppor,CLICK,2542,1223,"['2692', '3482', '3769', '4146', '5048', '5267', '2356', '2542', '2608', '3060']",0,0,0,1,0,8,1,0,1
+31,Find the most popular guitar tab for Absolute Beginners.,CLICK,663,900,"['652', '663', '677', '3191', '812', '1616', '1626', '2161', '2363', '2458']",0,1,1,1,1,2,1,1,1
+32,Add the most most popular of all time tab to a playlist,CLICK,675,849,"['2273', '675', '689', '792', '798', '1598', '1735', '2143', '2276', '2371']",0,1,1,1,0,2,1,1,1
+33,Find the most expensive ticket for New York Knicks game on A,CLICK,85,709,"['232', '2473', '971', '2205', '3875', '373', '1972', '2113', '2287', '2296']",0,0,0,0,0,-1,1,0,0
+34,Book a WWE ticket for price range between $50 to $100.,CLICK,76,707,"['3868', '224', '3884', '2466', '76', '2197', '365', '1964', '2105', '2279']",0,0,1,1,1,5,1,0,1
+35,Buy tickets for a group at Hurricane harbor Phoenix on April,CLICK,1080,965,"['1089', '1803', '3196', '3935', '1109', '1125', '1165', '1173', '1221', '1285']",0,0,0,0,0,-1,1,0,0
+36,Sign up for emails using the name Dick Smith and the email s,SELECT,113,958,"['2764', '2781', '2756', '1062', '1776', '3168', '3907', '2798', '113', '1078']",0,0,0,1,0,9,1,0,1
+37,Book the cheapest likely to sell out activity in Los Angeles,CLICK,117,567,"['506', '556', '698', '840', '1154', '1250', '400', '1728', '252', '255']",0,0,0,0,0,-1,1,0,0
+38,Find climbing gear and sort the results by price high to low,CLICK,1727,1969,"['1791', '2345', '116', '81', '774', '1036', '1512', '1518', '1526', '1538']",0,0,0,0,0,-1,1,0,0
+39,Add Western Digital internal SSD with 1TB storage and 8GB Ra,CLICK,145,4615,"['8185', '17240', '17097', '15974', '16846', '541', '154', '8346', '17406', '954']",0,0,0,0,0,-1,1,0,0
+40,Get the most popular documentary tv series sorted by IMDB ra,CLICK,166,719,"['1751', '2240', '2283', '2298', '2308', '217', '259', '293', '296', '299']",0,0,0,0,0,-1,0,0,0
+41,Show top 50 Movies and TV shows by Sci fi genre.,CLICK,209,718,"['260', '302', '254', '257', '237', '296', '279', '299', '2040', '2059']",0,0,0,0,0,-1,0,0,0
+42,Show review of Prometheus movie.,CLICK,486,471,"['917', '491', '1176', '886', '908', '914', '920', '923', '114', '1031']",0,0,0,0,0,-1,0,0,0
+43,Open the Resident evil 4 game guide.,CLICK,547,546,"['598', '1173', '961', '1002', '2009', '2013', '1080', '1202', '1220', '1233']",0,0,0,0,0,-1,0,0,0
+44,Find nearest Sprouts Farmers Market and add two fruits and o,CLICK,143,174,"['306', '257', '459', '241', '254', '259', '238', '245', '286', '271']",0,0,0,0,0,-1,0,0,0
+45,Add a new address to the account. The address is 2983 Mariet,CLICK,278,176,"['276', '278', '260', '273', '257', '264', '304', '289', '324', '336']",0,1,1,1,0,2,1,1,1
+46,Add 2 different flavor dog treats and one dog food with lowe,CLICK,171,170,"['307', '278', '133', '138', '606', '653', '263', '275', '280', '260']",0,0,0,0,0,-1,1,0,0
+47,Find the newest movies for rent  in the Redbox kiosk at any ,CLICK,400,574,"['309', '400', '315', '1741', '1745', '439', '525', '551', '635', '666']",0,1,1,1,1,2,1,1,1
+48,Find a 3-star rated hostel with balcony and free cancellatio,CLICK,319,1329,"['758', '661', '1034', '830', '1583', '1780', '1798', '1816', '1834', '1852']",0,0,0,0,0,-1,1,0,1
+49,Find the list of off-Broadway theatre shows on April 19,CLICK,89,709,"['89', '235', '2584', '2476', '376', '2115', '2289', '2298', '2101', '3076']",1,1,1,1,0,1,1,0,1
+50,Show MLB tickets for this weekend and select the next one.,SELECT,75,709,"['3867', '3880', '3893', '2193', '3864', '381', '2284', '221', '2462', '437']",0,0,0,0,0,-1,1,0,0
+51,Go to the list of ballet event for the next 30 days.,CLICK,87,709,"['2298', '234', '375', '1974', '2115', '2289', '395', '400', '405', '410']",0,0,0,0,0,-1,1,0,0
+52,Show me all NFL tickets,CLICK,79,709,"['225', '390', '2466', '633', '2197', '3868', '79', '1964', '2105', '2279']",0,0,0,1,0,7,1,0,0
+53,Buy two tickets for the Boston Red Sox vs. New York Yankees ,CLICK,103,709,"['3893', '491', '3668', '4015', '2223', '3896', '3909', '250', '3922', '2491']",0,0,0,0,0,-1,1,0,0
+54,Add two pairs of women's Pink sweet pants in XXL size to you,CLICK,523,541,"['2563', '2706', '523', '864', '550', '575', '583', '587', '590', '649']",0,1,1,1,0,3,1,0,1
+56,Open the page to schedule a Model X test drive.,CLICK,3591,140,"['3554', '3558', '3562', '3566', '3634', '3652', '3723', '3741', '3804', '3822']",0,0,0,0,0,-1,1,0,0
+57,Show me a map with charging stations in London.,CLICK,3639,140,"['3714', '3639', '3643', '3566', '3578', '3583', '3593', '3598', '3602', '3606']",0,1,1,1,0,2,1,1,0
+58,View inventory of Tesla Model S that are blue and new with 1,CLICK,3566,140,"['3899', '3917', '3981', '3999', '3566', '3569', '3573', '3577', '4241', '4308']",0,0,1,1,1,5,1,0,1
+59,Show me the best seller accessories for the Model X,CLICK,3557,140,"['3528', '3532', '3536', '3540', '3640', '3564', '3569', '3492', '3504', '3509']",0,0,0,0,0,-1,1,0,0
+60,Add a Tesla Shop Gift Card for April May with the email apri,CLICK,3565,140,"['3565', '4166', '4178', '4210', '4277', '3527', '3647', '3572', '3577', '3500']",1,1,1,1,0,1,1,0,1
+61,Show me the inventory of the Tesla Model S within 200 miles ,CLICK,3566,140,"['3566', '3569', '3573', '3577', '3898', '3916', '3980', '3998', '4240', '4307']",1,1,1,1,0,1,1,0,1
+62,Go to the page with help in choosing a solar energy product ,CLICK,3564,140,"['3560', '3564', '3535', '3656', '3580', '3585', '3508', '3520', '3525', '3540']",0,1,1,1,1,2,1,1,1
+63,Schedule a demo drive for Model Y for Roy Adams with phone n,CLICK,3619,140,"['3619', '3636', '3707', '3725', '3788', '3806', '3848', '3854', '3930', '3936']",1,1,1,1,0,1,1,0,1
+64,Find the cheapest power supply unit with at least 600W power,CLICK,123,4289,"['16118', '639', '1111', '1344', '1828', '2528', '3879', '3946', '4053', '8441']",0,0,0,0,0,-1,1,0,0
+65,"Find all Uniqlo's located in Chicago, IL.",CLICK,1764,572,"['494', '496', '656', '658', '823', '256', '824', '975', '977', '1123']",0,0,0,0,0,-1,1,0,0
+66,Show me the list of baby products that are on sale and under,CLICK,290,631,"['339', '506', '507', '666', '668', '838', '840', '992', '994', '1140']",0,0,0,0,0,-1,1,0,1
+67,Find a black blazer for men with L size and add to wishlist.,CLICK,219,586,"['367', '370', '530', '532', '690', '692', '828', '314', '351', '830']",0,0,0,0,0,-1,0,0,0
+68,Delete the history of what i heard recently.,CLICK,268,1694,"['749', '805', '856', '976', '982', '1018', '1024', '1060', '1066', '1102']",0,0,0,0,0,-1,1,0,0
+69,Like a game mix album.,CLICK,184,1619,"['802', '844', '808', '814', '886', '928', '970', '1013', '1056', '1099']",0,0,0,0,0,-1,1,0,0
+70,Show me the list of playstation 5 games available for pre-or,CLICK,532,885,"['1046', '872', '976', '1018', '1025', '1039', '1075', '1230', '1239', '1527']",0,0,0,0,0,-1,1,0,0
+71,sell playstation controller for cash credit on GameStop in 4,CLICK,148,975,"['907', '1053', '1060', '1265', '1274', '1390', '1599', '2537', '454', '885']",0,0,0,0,0,-1,1,0,0
+72,Find the trade-in options for PS4.,CLICK,127,885,"['2692', '863', '885', '989', '998', '1017', '1024', '1031', '1038', '1045']",0,0,0,0,0,-1,1,0,0
+73,Find the channel number for the local CBS in Spokane Washing,CLICK,170,972,"['2903', '2941', '4353', '3469', '764', '767', '770', '773', '776', '779']",0,0,0,0,0,-1,1,0,0
+74,Search for Castles in Europe for a week next month and price,CLICK,899,827,"['934', '904', '940', '1060', '1069', '927', '1079', '899', '910', '839']",0,0,0,1,0,8,1,0,0
+75,List all George Clooney movies and sort them by box office r,CLICK,122,1808,"['2059', '3109', '772', '791', '811', '832', '870', '876', '910', '1981']",0,0,0,0,0,-1,1,0,1
+76,Search for all Alternative Concerts taking place in New York,CLICK,2039,1209,"['2642', '2714', '2834', '3095', '3167', '3359', '4097', '445', '934', '1085']",0,0,0,0,0,-1,1,0,0
+77,Show me the page with information about the NBA Finals sched,CLICK,112,1250,"['798', '706', '712', '1258', '796', '799', '869', '902', '904', '1260']",0,0,0,0,0,-1,1,0,0
+78,"Search for concerts taking place in Los Angeles, CA in the n",CLICK,2098,1257,"['2858', '3033', '3675', '3725', '3775', '3825', '3950', '3975', '4000', '4025']",0,0,0,0,0,-1,1,0,0
+79,View the special timetable for Far Rockaway Branch of the Lo,CLICK,178,349,"['1367', '1499', '1932', '462', '1817', '385', '698', '118', '120', '781']",0,0,0,0,0,-1,1,0,0
+80,Find the motorcycle toll fee for the Queens midtown tunnel.,CLICK,187,347,"['394', '707', '127', '129', '790', '130', '1045', '1369', '1501', '424']",0,0,0,0,0,-1,1,0,1
+81,"Plan a trip from Brooklyn, NY to Staten Island, NY on March ",CLICK,275,347,"['1990', '803', '1134', '215', '1140', '1471', '827', '1155', '1239', '1244']",0,0,0,0,0,-1,1,0,0
+82,Browse climbing courses within 50 miles of 90028.,CLICK,130,1922,"['1823', '1831', '1843', '1854', '1860', '1872', '1886', '1898', '1909', '1935']",0,0,0,0,0,-1,1,0,0
+83,Find $1 movie night film and rent blockers,CLICK,110,657,"['390', '1827', '524', '610', '636', '708', '740', '831', '844', '935']",0,0,0,0,0,-1,1,0,0
+84,Play the Wakanda Forever trailer,CLICK,107,664,"['514', '600', '626', '710', '741', '825', '838', '922', '937', '1021']",0,0,0,0,0,-1,1,0,0
+85,Contact Yeah You Right Events who are the organisers of the ,CLICK,106,653,"['356', '343', '1677', '891', '941', '1573', '1781', '462', '497', '310']",0,0,0,0,0,-1,1,0,0
+86,Find a music party in Ohio and follow its organizer,CLICK,340,164,"['515', '346', '357', '534', '696', '702', '340', '407', '328', '396']",0,0,0,1,0,7,1,0,0
+87,check the lowest price ticket for All star stand up comedy e,CLICK,93,703,"['298', '369', '7066', '7378', '7450', '7840', '8035', '8675', '180', '186']",0,0,0,0,0,-1,1,0,0
+88,review the dinner menu of La Bergamote restaurant in Hell's ,CLICK,90,699,"['7706', '90', '339', '7626', '8066', '8096', '8616', '178', '184', '246']",0,1,1,1,0,2,1,1,1
+89,search for art galleries in midtown,CLICK,98,703,"['7297', '7327', '7387', '7417', '8227', '185', '191', '253', '257', '261']",0,0,0,0,0,-1,1,0,0
+90,Find the price of Boys' INFANT UA SURGE 3 RUNNING SHOES. bla,CLICK,3529,1117,"['4441', '4650', '1730', '1826', '1886', '2289', '2299', '2356', '2428', '2518']",0,0,0,0,0,-1,1,0,0
+91,Find JetBlue career openings in New York,CLICK,145,338,"['1138', '424', '971', '518', '1029', '1082', '1187', '1535', '1784', '791']",0,0,0,0,0,-1,1,0,1
+92,Find check-in flight for John Smith having ticket no. 123456,CLICK,126,338,"['949', '769', '782', '797', '403', '496', '1007', '1060', '1116', '1165']",0,0,0,0,0,-1,1,0,0
+93,Book a flight + cruise for two flying from Atlanta in Octobe,SELECT,833,318,"['818', '833', '805', '920', '939', '1477', '977', '447', '843', '853']",0,1,1,1,1,2,1,1,1
+94,Find a wireless keyboard and mouse combo under $100.,CLICK,102,4620,"['8183', '16327', '8173', '8262', '1288', '1742', '2282', '2416', '9123', '9505']",0,0,0,0,0,-1,1,0,0
+95,Find the cheapest motel for 2 adults in Seattle from 11 May ,CLICK,97,584,"['344', '356', '360', '490', '907', '944', '1015', '113', '470', '115']",0,0,0,0,0,-1,1,0,0
+96,"Look for activities in Phuket, Thailand.",CLICK,77,548,"['1381', '1570', '1763', '1928', '311', '316', '328', '419', '332', '462']",0,0,0,0,0,-1,0,0,0
+97,Find a Ricky Kej track to listen and share which has been ad,CLICK,194,1055,"['947', '989', '1031', '1073', '1115', '1158', '1201', '1244', '1287', '1330']",0,0,0,0,0,-1,1,0,0
+98,Find the flight schedule between London and New York for Apr,CLICK,1075,693,"['187', '1075', '1349', '1463', '3694', '1106', '3999', '1012', '1015', '1018']",0,1,1,1,0,2,0,1,1
+99,Follow one of the team leaders of one of the NHL teams from ,CLICK,2234,679,"['2941', '2236', '2964', '3830', '4559', '2234', '2392', '2967', '4025', '4223']",0,0,0,1,0,6,1,0,1
